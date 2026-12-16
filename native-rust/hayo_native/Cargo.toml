@@ -1,0 +1,15 @@
+[package]
+name = "hayo_native"
+version = "0.1.0"
+edition = "2021"
+description = "Tier 1 ARM64 native accelerator for eFootball Mobile MOD73 (F3D1 3D face/ETC2 extractor, ARM64 7-site face hook engine, PlayerAppearance/Boots .bin parser)"
+
+[lib]
+name = "hayo_native"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+jni-exports = []
+
+[dependencies]

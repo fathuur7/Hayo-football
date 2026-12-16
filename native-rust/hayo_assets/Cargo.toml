@@ -1,0 +1,13 @@
+[package]
+name = "hayo_assets"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust UE4 AES-256-ECB IoStore portrait extractor and CriWare CPK / @UTF / WESYS reader & writer"
+
+[lib]
+name = "hayo_assets"
+crate-type = ["rlib"]
+
+[dependencies]
+hayo_native = { path = "../hayo_native", default-features = false }
+hayo_crypto = { path = "../hayo_crypto" }

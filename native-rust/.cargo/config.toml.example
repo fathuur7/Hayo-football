@@ -1,0 +1,14 @@
+# Copy this file to `.cargo/config.toml` (git-ignored) and point `linker`/`ar` at your
+# local Android NDK r27+ toolchain, or leave them commented and set the environment
+# variables CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER and CARGO_TARGET_AARCH64_LINUX_ANDROID_AR.
+[target.aarch64-linux-android]
+# Windows (replace ANDROID_NDK_HOME with your NDK directory):
+# linker = "ANDROID_NDK_HOME/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android31-clang.cmd"
+# ar = "ANDROID_NDK_HOME/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
+# Linux / macOS:
+# linker = "ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android31-clang"
+# ar = "ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar"
+rustflags = [
+    "-C", "link-arg=-Wl,-z,max-page-size=16384",
+    "-C", "link-arg=-Wl,--gc-sections",
+]

@@ -1,0 +1,15 @@
+[package]
+name = "hayo_hooks"
+version = "0.1.0"
+edition = "2021"
+description = "Unified ARM64 libUE4.so hook engine (GNU Build-ID validator + 7-site face/MU08 hooks + 5-site fps120 hooks)"
+
+[lib]
+name = "hayo_hooks"
+crate-type = ["rlib"]
+
+[dependencies]
+hayo_native = { path = "../hayo_native", default-features = false }
+
+[dev-dependencies]
+hayo_crypto = { path = "../hayo_crypto" }

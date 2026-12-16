@@ -1,0 +1,12 @@
+[package]
+name = "hayo_crypto"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency pure-Rust crypto & codecs for HAYO Football (AES-256 ECB/CBC/GCM, SHA-256, Gzip, MsgPack, Konami pes_msg, CityHash64, BLAKE3-256, KFASSET1)"
+
+[lib]
+name = "hayo_crypto"
+crate-type = ["rlib"]
+
+[dependencies]
+hayo_native = { path = "../hayo_native", default-features = false }

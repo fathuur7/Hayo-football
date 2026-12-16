@@ -1,0 +1,15 @@
+[package]
+name = "hayo_gateway"
+version = "0.3.0"
+edition = "2021"
+description = "Unified Tier 1 + Tier 2A + CustomSkills5 + SuperBlitz7 Android arm64-v8a JNI library for HAYO Football (20 JNI exports, zero external crates)"
+
+[lib]
+name = "hayo_gateway"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+hayo_native = { path = "../hayo_native", default-features = false }
+hayo_crypto = { path = "../hayo_crypto" }
+hayo_assets = { path = "../hayo_assets" }
+hayo_hooks = { path = "../hayo_hooks" }
